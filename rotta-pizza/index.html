@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La rotta della pizza – Radar QN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/radar.css">
+<link rel="stylesheet" href="stile.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="../assets/radar.js"></script>
+</head>
+<body>
+<main class="radar" id="viaggio-pizza">
+  <header>
+    <h1 class="r-title">Pizza, l'America passa avanti<br>Poi l'Italia si riprende la parola</h1>
+    <p class="r-sub">Più la pizza naviga in alto, più il suo nome ricorre nei libri americani rispetto a quelli italiani. Lungo la rotta, undici tappe di una storia di andata e ritorno</p>
+  </header>
+  <figure class="vp-scena" id="vp-g"><canvas id="vp-c" tabindex="0" role="img" aria-label="Il viaggio della parola pizza tra Italia e Stati Uniti dal 1900 al 2019: l'America supera l'Italia nel 1955, tocca il massimo vantaggio nel 1990 e viene superata nel 2013"></canvas><section class="vp-txt" id="vp-txt" aria-live="polite"></section></figure>
+  <div class="vp-ctrl"><button type="button" id="vp-play" class="vp-play">Avvia il viaggio</button><button type="button" id="vp-all">Tutta la rotta</button><span class="vp-sp"></span><button type="button" id="vp-prev" aria-label="Tappa precedente">←</button><button type="button" id="vp-next" aria-label="Tappa successiva">→</button></div>
+  <p class="vp-come">Per mezzo secolo la pizza è una parola quasi solo italiana. Nel 1955 i libri americani passano davanti, poi le due sponde si alternano fino al 1978. Da allora l'America resta in testa per 34 anni. Nel 2013 l'Italia la supera di nuovo e allunga. Tocca una data per fermarti a una tappa</p>
+  <p class="r-note">Nota: la posizione della pizza indica il peso dei libri americani sul totale delle due frequenze, media mobile su sette anni. Misura la presenza della parola nei libri digitalizzati, non i consumi. Prima del 1950 le citazioni sono poche e i valori vanno letti come tendenza. Il tratto punteggiato indica gli anni senza dati e ha solo valore illustrativo. L'asse del tempo è compresso prima del 1900</p>
+  <footer class="r-foot"><span>Fonte: Google Books Ngram (parola pizza, libri in italiano e in inglese americano); per le tappe, fonti elencate sotto</span><span>Elaborazione Radar – QN</span></footer>
+  <details class="vp-fonti"><summary>Fonti delle tappe</summary><p>
+    <a target="_blank" rel="noopener" href="https://www.festivaletteratura.it/it/news/l-evoluzione-della-pizza">Primo Ottocento e 1953 · Luca Cesari, Festivaletteratura</a><br>
+    <a target="_blank" rel="noopener" href="https://it.wikipedia.org/wiki/Pizza_Margherita">1858 · Usi e costumi di Napoli di De Bourcard, brano riportato</a><br>
+    <a target="_blank" rel="noopener" href="https://www.rte.ie/brainstorm/2023/0109/1345610-pizza-italy-history-culture-tradition-food">1889 · Rté, gli studi di Zachary Nowak sulla lettera</a><br>
+    <a target="_blank" rel="noopener" href="https://www.smithsonianmag.com/smart-news/father-american-pizza-not-who-we-thought-it-was-180971454/">1905 · Smithsonian Magazine, le ricerche di Peter Regas</a><br>
+    <a target="_blank" rel="noopener" href="https://www.americanheritage.com/american-pie">1958 · American Heritage, il numero delle pizzerie</a><br>
+    <a target="_blank" rel="noopener" href="https://www.wichita.edu/museums/pizzahutmuseum/">1958 · Wichita State University, il museo di Pizza Hut</a><br>
+    <a target="_blank" rel="noopener" href="https://www.rachellaudan.com/2014/05/the-pizza-effect.html">1970 · Rachel Laudan, il testo di Bharati</a><br>
+    <a target="_blank" rel="noopener" href="https://www.pizzanapoletana.org/en/opera">1984 · Associazione Verace Pizza Napoletana</a><br>
+    <a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/eli/reg/2010/97/oj">2010 · Regolamento Ue 97/2010</a><br>
+    <a target="_blank" rel="noopener" href="https://ich.unesco.org/es/RL/el-arte-de-los-pizzaiuoli-napolitanos-00722">2017 · Unesco</a><br>
+    <a target="_blank" rel="noopener" href="https://www.ilpost.it/2022/08/10/chiusura-dominos-pizza-italia-fallimento-franchising/">2022 · Il Post, la chiusura di Domino's</a></p></details>
+</main>
+<script src="grafico.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizza effect – Radar QN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/radar.css">
+<link rel="stylesheet" href="pizza.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="../assets/radar.js"></script>
+</head>
+<body>
+<main class="radar" id="pizza-effect">
+  <header>
+    <h1 class="r-title">Pizza effect, il viaggio di andata e ritorno</h1>
+    <p class="r-sub">Una tradizione parte, cambia all'estero e torna a casa più forte. Scegli una data: il protagonista di quella svolta sforna la pizza della sua epoca</p>
+  </header>
+  <div class="px-quadro"><figure class="px-scena" id="px-g">
+    <canvas id="px-c" tabindex="0" role="img" aria-label="Un pizzaiolo sforna la pizza dell'epoca scelta"></canvas>
+    <div class="px-carica" id="px-carica"><span>Scaldiamo il forno</span><i><b></b></i></div>
+  </figure>
+  <section class="px-txt" id="px-txt" aria-live="polite"></section></div>
+  <div class="px-ctrl"><button type="button" id="px-play" class="px-play">Avvia</button><button type="button" id="px-again">Sforna di nuovo</button><span class="px-sp"></span><button type="button" id="px-prev" aria-label="Data precedente">←</button><button type="button" id="px-next" aria-label="Data successiva">→</button></div>
+  <svg id="px-via" role="group" aria-label="Il percorso della pizza tra Italia e Stati Uniti"></svg>
+  <p class="r-note">Nota: pizze, forni e personaggi sono ricostruzioni illustrative, basate sulle descrizioni dell'epoca dove esistono. Nell'Ottocento ogni spicchio mostra una variante che si preparava come pizza a sé. Dove le fonti non descrivono il bordo, lo spessore è ipotizzato. Nel 1970 la quattro stagioni è un esempio di pizza ormai ricca di condimenti. Da tastiera usa le frecce per cambiare data e la barra spaziatrice per avviare</p>
+  <footer class="r-foot">
+    <span>Fonte: De Bourcard, Usi e costumi di Napoli (1858); Cesari, Storia della pizza (2023); Bharati (1970); regolamento Ue 97/2010</span>
+    <span>Elaborazione Radar – QN</span>
+  </footer>
+  <details class="px-fonti"><summary>Fonti e approfondimenti</summary><p>
+    <a target="_blank" rel="noopener" href="https://it.wikipedia.org/wiki/Pizza_Margherita">Ottocento · Emmanuele Rocco nel volume di De Bourcard, brano riportato</a><br>
+    <a target="_blank" rel="noopener" href="https://www.npr.org/2011/08/15/139640932/for-slice-of-fame-pizzerias-spar-over-oldest-title">1905 · Npr, Lombardi's e il forno a carbone</a><br>
+    <a target="_blank" rel="noopener" href="https://www.smithsonianmag.com/smart-news/father-american-pizza-not-who-we-thought-it-was-180971454/">1905 · Smithsonian Magazine, le pizzerie prima di Lombardi's</a><br>
+    <a target="_blank" rel="noopener" href="https://www.pbs.org/newshour/science/how-the-new-york-pizza-slice-became-universal">Anni Trenta · Pbs, il forno a gas e la pizza a fette</a><br>
+    <a target="_blank" rel="noopener" href="https://www.gamberorosso.it/attualita/pizza-margherita-storia-vera/">Anni Trenta · Gambero Rosso, i condimenti degli emigrati</a><br>
+    <a target="_blank" rel="noopener" href="https://ilfattoalimentare.it/storia-della-pizza-da-napoli-a-hollywood-il-saggio-di-luca-cesari.html">Anni Cinquanta · Il Fatto Alimentare, il saggio di Luca Cesari</a><br>
+    <a target="_blank" rel="noopener" href="https://www.festivaletteratura.it/it/news/l-evoluzione-della-pizza">Anni Cinquanta · Festivaletteratura, l'evoluzione della pizza</a><br>
+    <a target="_blank" rel="noopener" href="https://www.rachellaudan.com/2014/05/the-pizza-effect.html">1970 · Rachel Laudan, il testo di Bharati</a><br>
+    <a target="_blank" rel="noopener" href="https://eur-lex.europa.eu/eli/reg/2010/97/oj">2010 · Regolamento Ue 97/2010</a></p></details>
+</main>
+<script>function IMG(n){return "img/"+n+".webp"}</script>
+<script src="pizza.js"></script>
+</body>
+</html>

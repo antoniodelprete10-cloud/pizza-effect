@@ -1,0 +1,23 @@
+:root{--ciano:#0086b8;--ciano-2:#0095c8}:root[data-theme="dark"]{--ciano:#35b6e0;--ciano-2:#1ea4d2}
+:root{--sag:#1b1d1f}:root[data-theme="dark"]{--sag:#d7d8da}
+.ns-tab{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:18px 0 10px}
+.ns-tab button{font:600 13.5px/1.2 var(--sans);color:var(--ink);background:transparent;border:1px solid var(--grey-light);border-radius:4px;padding:9px 6px 8px;cursor:pointer}
+.ns-tab svg{display:block;height:46px;margin:0 auto 6px;max-width:100%}.ns-tab button:hover{border-color:var(--ciano)}.ns-tab button:focus-visible{outline:2px solid var(--ciano);outline-offset:2px}
+.ns-tab button[aria-selected=true]{background:#0079a6;border-color:#0079a6;color:#fff;--sag:#fff;--bg:#0079a6}
+.ns-scena{margin:0;border-radius:4px;overflow:hidden;background:#1a4353}.ns-scena canvas{display:block;width:100%}
+.ns-ctrl{display:flex;align-items:center;justify-content:space-between;margin:10px 0 0}.ns-ctrl button{font:600 14px/1 var(--sans);background:#0079a6;color:#fff;border:0;border-radius:3px;padding:12px 14px;cursor:pointer}
+.ns-leg{font-size:13px;color:var(--ink-2);display:flex;align-items:center;gap:7px}.ns-leg i{width:26px;border-top:3px dashed var(--grey)}.ns-leg i.r{border-top:4px solid var(--ciano-2);margin-left:10px}
+.ns-scena{position:relative}
+.ns-txt{position:absolute;color:#fff;right:0;top:0;bottom:0;width:37%;padding:20px 20px 16px 4px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:11px}
+.ns-txt h2{font:700 24px/1.1 var(--serif);margin:0 0 4px;color:#fff}
+.ns-s{border-left:3px solid rgba(255,255,255,.22);padding:1px 0 1px 13px;cursor:pointer;opacity:.42;transition:opacity .6s,border-color .6s;background:none}
+.ns-s.ok{opacity:.86}.ns-s.on{opacity:1;border-color:#5ecbee}.ns-s:focus-visible{outline:2px solid #5ecbee;outline-offset:3px}
+.ns-s span{display:block;font-size:13px;font-weight:600;color:#c4d3d9}.ns-s b{display:block;font:700 25px/1.05 var(--serif);color:#5ecbee;margin:1px 0 3px}.ns-s p{margin:0;font-size:14.5px;line-height:1.38}
+.ns-nav{display:none}
+.vp-fonti{font-size:12px;color:var(--ink-2);margin-top:8px}.vp-fonti a{color:inherit;line-height:1.9}.vp-fonti summary{cursor:pointer}
+@media(max-width:651px){.ns-txt{top:auto;left:0;width:auto;padding:0 14px 14px;justify-content:flex-start;height:var(--ht);gap:8px}.ns-txt h2{font-size:21px;margin:0}
+.ns-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.ns-nav button{font:600 13.5px/1 var(--sans);color:#fff;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:3px;padding:10px 4px;cursor:pointer}.ns-nav .on{background:#0079a6;border-color:#5ecbee}
+.ns-s{display:none;border:0;padding:0}.ns-s.on{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline}.ns-s p{grid-column:1/-1;order:3;font-size:15.5px;line-height:1.4}.ns-s span{order:2}.ns-s b{font-size:26px}}
+@media(max-width:560px){.ns-tab{grid-template-columns:repeat(3,1fr);gap:6px}.ns-tab button{font-size:13px;padding:6px 4px}.ns-tab svg{height:32px;margin-bottom:3px}}
+.ns-s i{font-style:normal}@media(max-width:651px){.ns-s i{display:none}.ns-s span{white-space:nowrap}}
+.ic .k{fill:var(--sag)}.ic .w,.ic .tx{fill:var(--bg)}.ic .l{fill:none;stroke:var(--bg);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.ic .s{fill:none;stroke:var(--sag);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.ic .t{fill:none;stroke:var(--sag);stroke-width:1.5;stroke-linecap:round}.ic .tx{font:700 15px "Libre Franklin",Arial,sans-serif;letter-spacing:1.5px}

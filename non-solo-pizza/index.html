@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non solo pizza – Radar QN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/radar.css">
+<link rel="stylesheet" href="stile.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="../assets/radar.js"></script>
+</head>
+<body>
+<main class="radar" id="non-solo-pizza">
+  <header>
+    <h1 class="r-title">Non solo pizza<br>Le tradizioni che tornano cambiate</h1>
+    <p class="r-sub">Partono, si trasformano all'estero e rientrano in patria con un prestigio nuovo. Scegli una tradizione per seguirne il viaggio, o gira il mappamondo trascinandolo</p>
+  </header>
+  <div class="ns-tab" id="ns-tab" role="tablist"></div>
+  <figure class="ns-scena" id="ns-g"><canvas id="ns-c" role="img"></canvas><section id="ns-txt" class="ns-txt"></section></figure>
+  <div class="ns-ctrl"><button type="button" id="ns-play">Rivedi il viaggio</button><span class="ns-leg"><i></i>andata<i class="r"></i>ritorno</span></div>
+  <p class="r-note">Nota: i rilievi sono accentuati per renderli visibili. I percorsi uniscono i luoghi simbolo di ogni storia e non rappresentano rotte reali. Lo yoga è il caso più intrecciato: la trasformazione è avvenuta in India e in Occidente nello stesso periodo</p>
+  <footer class="r-foot"><span>Fonte: National Geographic, Bbc, History, Rté, Google Arts &amp; Culture, Nippon.com, Rnz</span><span>Elaborazione Radar – QN</span></footer>
+  <details class="vp-fonti"><summary>Fonti e approfondimenti</summary><p>
+    <a target="_blank" rel="noopener" href="https://ilfattoalimentare.it/storia-della-pizza-da-napoli-a-hollywood-il-saggio-di-luca-cesari.html">Pizza · Il Fatto Alimentare, il saggio di Luca Cesari</a><br>
+    <a target="_blank" rel="noopener" href="https://www.nationalgeographic.com/premium/article/tango-birth-origins-dance-ballroom-buenos-aires-argentina">Tango · National Geographic</a><br>
+    <a target="_blank" rel="noopener" href="https://www.bbc.com/news/world-40354525">Yoga · Bbc, che cosa è cambiato</a><br>
+    <a target="_blank" rel="noopener" href="https://www.history.com/articles/yoga-vivekananda-america">Yoga · History, Vivekananda a Chicago</a><br>
+    <a target="_blank" rel="noopener" href="https://www.rte.ie/brainstorm/2024/0315/1437752-st-patricks-day-parade-america-ireland-britain-history">San Patrizio · Rté, storia della parata</a><br>
+    <a target="_blank" rel="noopener" href="https://www.history.com/articles/st-patricks-day-origins-america">San Patrizio · History, il festival di Dublino</a><br>
+    <a target="_blank" rel="noopener" href="https://artsandculture.google.com/story/the-roots-of-ramen/CAVxS5QL1jNFKw?hl=en">Ramen · Google Arts &amp; Culture con il museo di Yokohama</a><br>
+    <a target="_blank" rel="noopener" href="https://www.nippon.com/en/articles/-/13321">Ramen · Nippon.com, le catene all'estero</a><br>
+    <a target="_blank" rel="noopener" href="https://www.rnz.co.nz/news/world/316857/bond-inspires-mexico-city-day-of-the-dead-parade">Giorno dei morti · Rnz, la prima parata</a></p></details>
+</main>
+<script src="grafico.js"></script>
+</body>
+</html>
